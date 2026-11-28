@@ -1,0 +1,20 @@
+# Build output
+*.exe
+*.dcu
+*.res
+*.dll
+*.map
+*.lnk
+
+# Delphi IDE / compiler residue
+__history/
+__recovery/
+*.dsk
+*.dproj.local
+*.identcache
+*.local
+*.~*
+
+# Generated images (assets/ipall.ico is committed)
+assets/ipall-256.png
+assets/preview.png
